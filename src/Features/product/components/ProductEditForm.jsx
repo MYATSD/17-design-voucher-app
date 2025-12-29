@@ -71,6 +71,8 @@ const ProductEditCard = () => {
 
       {isLoading ? (
         <div>
+
+          <h1>Loading ....</h1>
           <div className="mb-5 animate-pulse">
             <label
               htmlFor="first_name"
